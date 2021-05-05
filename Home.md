@@ -1,7 +1,7 @@
 # Welcome to the lsobot wiki!
 
 ## Regrading Functionality
-As we all know the AI LSO is quite particular, verbose, and experiences a few common and infuriating bugs when it comes to grading on the server-side. To combat this, LsoBot rewrites grades as they come in to better match a) human LSOs b) The grade you got on the client-side. This is not a perfect system, still a WIP, and may need to a loss of information in the grade but the goal is to keep information loss limited while producing better readable grades.
+As we all know the AI LSO is quite particular, verbose, and experiences a few common and infuriating bugs when it comes to grading on the server-side. To combat this, LsoBot rewrites grades as they come in to better match human LSOs and the grade you got on the client-side. This is not a perfect system, still a WIP, and may lead to a loss of information in the grade but the goal is to keep information loss limited while producing better readable grades.
 
 For instance, we can replace this absolutely disgusting stock grade with contradictions and extraneous drifts with start line ups, multiple power calls in close, and the infamous EGIW and SLOX that appears with 95% of Tomcat passes:
 
