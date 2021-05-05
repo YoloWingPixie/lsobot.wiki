@@ -36,7 +36,7 @@ The following comments are generally too sensitive or bugged out in either the F
 
 ### Grading re-write
 
-* When DRX and LURX or DLX and LULX are called together, rewritten with LURX and LULX respectively. 
+* When `DRX` and `LURX` or `DLX` and `LULX` are called together, rewritten with `LURX` and `LULX` respectively. 
 
    e.g. 
 
@@ -45,7 +45,7 @@ The following comments are generally too sensitive or bugged out in either the F
    After: `(OK) (Fair): _WX_ _LURX_ _DRIM_ (LURIM) WIRE# 3`
 
 
-* When PIC and PPPIC are called together, rewritten as PPPIC
+* When `PIC` and `PPPIC` are called together, rewritten as `PPPIC`
 
    e.g.
 
@@ -53,7 +53,7 @@ The following comments are generally too sensitive or bugged out in either the F
 
    After: ` OWO (Own Wave Off): _LOIC_ _PPPIC_ `
 
-* When DRX and DLX appear together, they are replaced with the one that was called first. While technically possible this is usually the LSO mistaking a late lineup
+* When `DRX` and `DLX` appear together, they are replaced with the one that was called first. While technically possible this is usually the LSO mistaking a late lineup
 
    e.g. 
 
@@ -61,7 +61,7 @@ The following comments are generally too sensitive or bugged out in either the F
 
    After:  `C (CUT): _DRX_  _DRIM_ LOIC (EGTL) WIRE# 3`
 
-* When WO(AFU)(IC|AR|IM) appear with a WIRE, or WO(AFU)TL appears replace the WO grade with a cut pass.
+* When `WO(AFU)(IC|AR|IM)` appears with a `WIRE# #`, or `WO(AFU)TL` appears replace the WO grade with a cut pass.
 
    e.g. 
 
