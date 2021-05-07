@@ -1,8 +1,8 @@
 # Prerequisites
 
-* Powershell 5.1 - This is installed by default on Server 2016-2019 and Windows 10.
-* Administrative rights to register the Event Log Source, however normal operation does not require admin rights.
-* Manage Webhooks rights on the Discord server to create the webhook
+* **Powershell 5.1** - This is installed by default on Server 2016-2019 and Windows 10.
+* **Windows Administrative rights** to register the Event Log Source, however normal operation does not require admin rights.
+* **Manage Webhooks rights** on the Discord server to create the webhook
 
 ### A note on Admin rights
 
