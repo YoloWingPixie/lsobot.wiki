@@ -24,7 +24,9 @@ Grades are currently reformatted as follows:
 
 `GRADE:WO` -> `WO (Wave Off)`
 
-`GRADE:OWO` -> `OWO (Own Wave Off`
+`GRADE:OWO` -> `OWO (Own Wave Off)`
+
+`GRADE:WO` ->  Bolter Dection -> `B (Bolter)`
 
 
 ### Grading comment removal
@@ -33,6 +35,9 @@ The following comments are generally too sensitive or bugged out in either the F
 `SLOX`, `EGIW`
 
 `[BC]` is also removed to allow for grading even when no AI ball call is made
+
+### Bolter Detection
+When evaluating WOs, LSO BOT will sleep for 6 seconds on detection of a Wave off, and then grab additional context around the landing event. It will evaluate the context for a takeoff event made by the same pilot which indicates a Bolter. 
 
 ### Grading re-write
 
