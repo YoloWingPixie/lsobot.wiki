@@ -1,15 +1,7 @@
 # Prerequisites
 
 * **Powershell 5.1** - This is installed by default on Server 2016-2019 and Windows 10.
-* **Windows Administrative rights** to register the Event Log Source, however normal operation does not require admin rights.
 * **Manage Webhooks rights** on the Discord server to create the webhook
-
-### A note on Admin rights
-
-Specifically, the Register script needs administrator rights to run this line:
-
-      New-EventLog -LogName 'Application' -Source 'LSO Bot'
-All this does is allow LSO BOT to write to the Windows Application log by creating a Source for it to write to.
 
 # Creating Discord Webhook
 
@@ -25,23 +17,25 @@ All this does is allow LSO BOT to write to the Windows Application log by creati
 
 # Installing LSO BOT
 
-1. Open LSO BOT.ps1 and update the following variables:
+1. Copy the LsoBot folder wherever you downloaded it from Github to your DCS server. Place it in an appropriate folder. Recommend: C:\Scripts or C:\LsoBot or something similar in the root of C:\ or in a common scripts folder.
 
-          $logpath = The location of your dcs.log. Defaults to $env:USERPROFILE\Saved Games\DCS.openbeta_server\Logs\dcs.log
-  
-           $hookUrl = The URL for your Discord webhook
+2. Open LsoBot-Config.psd1 and update the following variables. You can also edit options. View the file for option settings.
 
-2. Place LsoBot.ps1, LsoBot-Register.ps1, and LsoBot-Deregister.ps1 on the DCS World server in a folder. Recommend: C:\Scripts or C:\LsoBot or something similiar in the root of C:\ or in a common scripts folder.
+```powershell
 
-3. Open LsoBot-Register.ps1 and update $filePath to the location of LsoBot.ps1. Defaults to C:\Scripts\LsoBot.ps1
+          webHookUrl = The URL for your Discord webhook
 
-4. Open Powershell **as an Administrator**
 
-5. Run `Set-ExecutionPolicy -ExecutionPolicy Unrestricted`
+          logpath = The location of your dcs.log. # Defaults to $env:USERPROFILE\Saved Games\DCS.openbeta_server\Logs\dcs.log
+```
 
-    * By default Windows 10 machines do not all scripts to be run at all, this command allows the current Powershell window to run unsigned Powershell scripts. You can also re-save the scripts yourself on Windows Server 2016 and 2019 machines and keep the default ExecutionPolicy, as self made scripts do not need to be signed.
+3. Open Powershell **as an Administrator**
 
-5. Change directory to the folder used above. e.g. `cd C:\Scripts`
+4. Run `Set-ExecutionPolicy -ExecutionPolicy Unrestricted`
+
+    * By default Windows 10 machines do not all scripts to be run at all, this command allows the current Powershell window to run unsigned Powershell scripts. You can also re-save the scripts yourself on Windows Server 2016 and 2019 machines and keep the default ExecutionPolicy, as self-made scripts do not need to be signed.
+
+5. Change the directory to the LsoBot folder, wherever you placed it. e.g. `cd C:\Scripts\LsoBot`
 
 6. Run `.\LsoBot-Register.ps1` 
 
@@ -51,4 +45,4 @@ All this does is allow LSO BOT to write to the Windows Application log by creati
 
 8. If you need to stop the bot from sending messages to Discord, run `.\LsoBot-Deregister.ps1` from Powershell. 
 
-9. To start LSO Bot again, simply run `.\LsoBot-Register.ps1`. You do not need to run as administrator on subsequent runs. 
+9. To start LSO Bot again, simply run `.\LsoBot-Register.ps1`.
