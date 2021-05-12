@@ -31,7 +31,7 @@
 
 3. Open Powershell **as an Administrator**
 
-4. Run `Set-ExecutionPolicy -ExecutionPolicy Unrestricted`
+4. Run `Set-ExecutionPolicy -ExecutionPolicy Unrestricted` (Windows 10 users: `Set-ExecutionPolicy -ExecutionPolicy Bypass`)
 
     * By default Windows 10 machines do not all scripts to be run at all, this command allows the current Powershell window to run unsigned Powershell scripts. You can also re-save the scripts yourself on Windows Server 2016 and 2019 machines and keep the default ExecutionPolicy, as self-made scripts do not need to be signed.
 
