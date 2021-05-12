@@ -41,6 +41,23 @@
 
    * You should receive a response indicating that a Powershell scheduled job was created.
 
+6a. Windows 10 installations:
+
+    1. Open Task Scheduler, you can search for it at your Start Menu
+
+    2. Navigate to Task Scheduler Library -> Microsoft -> Windows -> Powershell -> ScheduledJobs
+
+    3. Right Click on `LSO Check` and hit `Properties`
+
+    4. Towards the bottom of the `General` tab there should be a `Security Options` section with your username filled in. Uncheck `Do not store password.`.
+
+    5. Hit Ok.
+
+    6. Enter your password when prompted (It's encrypted still and only Windows sees this, not the script).
+
+    7. Wait up to 10 minutes or right-click the job again and hit `Run Now`
+
+
 7. Land on the carrier and each trap should result in a message to the Discord channel with the webhook.
 
 8. If you need to stop the bot from sending messages to Discord, run `.\LsoBot-Deregister.ps1` from Powershell. 
